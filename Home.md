@@ -17,7 +17,7 @@ We implement an application to help CmpE people know each other's work, interest
 # Team Members: #
 
   * [Mert Can Çüçen](MertCan.md)
-  * [Alper Ahmetoğlu](Alper.md)
+  * [Alper Ahmetoğlu](Alper)
   * [Müge Kurtipek](Muge.md)
   * [Leven Özmen](Levent.md)
   * [Berfu Büyüköz](Berfu.md)
