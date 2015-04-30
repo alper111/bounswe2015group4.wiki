@@ -38,33 +38,33 @@ We implement an application to help CmpE people know each other's work, interest
 
 # Research Topics: #
 
-  * [Crowdsourcing Application](Crowdsourcing.md)
-  * [Semantic Tagging and Searching](SemanticTaggingAndSearching.md)
-  * [Building Android Application](BuildingAndroidApplication.md)
+  * [Crowdsourcing Application](Crowdsourcing)
+  * [Semantic Tagging and Searching](SemanticTaggingAndSearching)
+  * [Building Android Application](BuildingAndroidApplication)
 
 # Project Documents: #
 
-  * [User Stories About Our Project](UserStories.md)
-  * [Domain Analysis of Our Project](DomainAnalysis.md)
-  * [Requirements of Our Project](Requirements.md)
-  * [Scenarios](Scenarios.md)
-  * [Use Cases](UseCases.md)
+  * [User Stories About Our Project](UserStories)
+  * [Domain Analysis of Our Project](DomainAnalysis)
+  * [Requirements of Our Project](Requirements)
+  * [Scenarios](Scenarios)
+  * [Use Cases](UseCases)
   * [Presentation document for a scenario](https://docs.google.com/document/d/1x5UzbFaG_Ybu8f8JqZRKlMCu5M6xmamnjabJemGKYOE/edit)
-  * [Class Diagram](ClassDiagram.md)
-  * [Sequence Diagrams](SeqDiagrams.md)
-  * [Test Cases](TestCases.md)
+  * [Class Diagram](ClassDiagram)
+  * [Sequence Diagrams](SeqDiagrams)
+  * [Test Cases](TestCases)
 
 # Project Mockups #
 
-  * [Mobile Mockups](MobileMockups.md)
-  * [Web Mockups](WebMockups.md)
+  * [Mobile Mockups](MobileMockups)
+  * [Web Mockups](WebMockups)
 
 # Meetings: #
 
-  * [Meeting1-20.02.2015](Meeting1.md)
-  * [Meeting2-04.03.2015](Meeting2.md)
-  * [Meeting with Customer1-04.03.2015](MeetingCustomer1.md)
-  * [Meeting3-13.03.2015](Meeting3.md)
-  * [Meeting4-21.03.2015](Meetin4.md)
-  * [Meeting with Customer2-25.03.2015](CustomerMeeting2.md)
-  * [Meeting5-29.03.2015](Meeting5.md)
+  * [Meeting1-20.02.2015](Meeting1)
+  * [Meeting2-04.03.2015](Meeting2)
+  * [Meeting with Customer1-04.03.2015](MeetingCustomer1)
+  * [Meeting3-13.03.2015](Meeting3)
+  * [Meeting4-21.03.2015](Meetin4)
+  * [Meeting with Customer2-25.03.2015](CustomerMeeting2)
+  * [Meeting5-29.03.2015](Meeting5)
