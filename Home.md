@@ -53,6 +53,7 @@ We implement an application to help CmpE people know each other's work, interest
   * [Class Diagram](ClassDiagram)
   * [Sequence Diagrams](SeqDiagrams)
   * [Test Cases](TestCases)
+  * [Project Plan](ProjectPlan)
 
 # Project Mockups #
 
