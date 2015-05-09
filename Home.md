@@ -70,3 +70,8 @@ We implement an application to help CmpE people know each other's work, interest
   * [Meeting4-21.03.2015](Meetin4)
   * [Meeting with Customer2-25.03.2015](CustomerMeeting2)
   * [Meeting5-29.03.2015](Meeting5)
+
+# Meetings: #
+
+  * [Doxygen documents for the MathematicalOperations class](https://github.com/bounswe/bounswe2015group4/wiki/DoxygenDocumentationForMathOps.zip)
+
