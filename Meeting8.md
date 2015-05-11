@@ -17,4 +17,4 @@
 ## Actions: ##
 
 
-  * Drawing activity diagrams (Mertcan, İlke)
+  * Drawing activity diagrams (Mertcan, İlke, Berfu)
