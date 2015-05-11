@@ -55,6 +55,7 @@ We implement an application to help CmpE people know each other's work, interest
   * [Test Cases](TestCases)
   * [Project Plan](ProjectPlan)
   * [Responsibility Assignment Matrix](RAM)
+  * [Doxygen documents for the MathematicalOperations class](https://github.com/bounswe/bounswe2015group4/wiki/DoxygenDocumentationForMathOps.zip)
 
 # Project Mockups #
 
@@ -74,7 +75,5 @@ We implement an application to help CmpE people know each other's work, interest
   * [Meeting7-02.05.2015](Meeting7)
   * [Meeting8-08.05.2015](Meeting8)
 
-# Meetings: #
 
-  * [Doxygen documents for the MathematicalOperations class](https://github.com/bounswe/bounswe2015group4/wiki/DoxygenDocumentationForMathOps.zip)
-
+  
