@@ -52,6 +52,7 @@ We implement an application to help CmpE people know each other's work, interest
   * [Presentation document for a scenario](https://docs.google.com/document/d/1x5UzbFaG_Ybu8f8JqZRKlMCu5M6xmamnjabJemGKYOE/edit)
   * [Class Diagram](ClassDiagram)
   * [Sequence Diagrams](SeqDiagrams)
+  * [Activity Diagrams](Activity-Diagram)
   * [Test Cases](TestCases)
   * [Project Plan](ProjectPlan)
   * [Responsibility Assignment Matrix](RAM)
