@@ -70,6 +70,9 @@ We implement an application to help CmpE people know each other's work, interest
   * [Meeting4-21.03.2015](Meetin4)
   * [Meeting with Customer2-25.03.2015](CustomerMeeting2)
   * [Meeting5-29.03.2015](Meeting5)
+  * [Meeting6-17.04.2015](Meeting6)
+  * [Meeting7-02.05.2015](Meeting7)
+  * [Meeting8-08.05.2015](Meeting8)
 
 # Meetings: #
 
