@@ -39,6 +39,7 @@
   * [Sequence Diagrams](SeqDiagrams)
   * [Test Cases](TestCases)
   * [Project Plan](ProjectPlan)
+  * [Activity Diagrams](Activity-Diagram)
 
 # Project Mockups #
 
