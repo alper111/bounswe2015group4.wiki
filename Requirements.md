@@ -36,9 +36,9 @@ specified in the system.
 
 > # Requirements #
 
-**1.Functional Requirements
-  * 1.1   Users
-    * 1.1.1**         New user shall sign up by providing their user name, email address and password to the system.
+* **1.Functional Requirements**
+  * **1.1   Users**
+    * **1.1.1**         New user shall sign up by providing their user name, email address and password to the system.
       * **1.1.1.1** User shall be able to request system to reset his/her password.
       * **1.1.1.2** User shall be able to change his/her password.
     * **1.1.2**         User shall log in to the system by using their user name and password
@@ -100,8 +100,8 @@ specified in the system.
     * **1.6.2**	Notifications shall contain an information about, why it has been created.
   * **1.7   Feedback**
     * **1.7.1**    End-user feedback shall be concerned by the project team to see needs and fallacies.
-**2.  Non- Functional Requirements
-  * 2.1 Availability**
+* **2.  Non- Functional Requirements**
+  * **2.1 Availability**
     * **2.1.1** Maximum time to recover in case of failure will be 12 hours.
   * **2.2 Security and Reliability**
     * **2.2.1** System shall consistently perform according to Feature Test, Load Test and Regression Test.
