@@ -74,7 +74,7 @@ specified in the system.
     * **1.1.20** Users shall be able to set the privacy options of a group
     * **1.1.21** Users shall be able to comment to events
       * **1.1.22** User shall be able to remove someone from his or her friends list.
-      * **1.1.23** User shall be able to report an interest grouo if s/he finds that interest group offensive.
+      * **1.1.23** User shall be able to report an interest group if s/he finds that interest group offensive.
       * **1.1.24** User shall be able to report an event if s/he finds that content offensive.
       * **1.1.25** User shall be able to leave a group or an event.
   * **1.2   Groups**
@@ -83,13 +83,13 @@ specified in the system.
       * **1.2.3**  Groups shall have privacy settings section.
         * **1.2.3.1** Groups shall have option to be visible only to group members.
         * **1.2.3.2** Groups shall have option to be only reachable but not visible to outsiders.
-      * **1.2.4** Requests for a group are sent to the administrator of the group.
+      * **1.2.4** Requests for a group are sent to the moderator of the group.
   * **1.3   Events**
     * **1.3.1**	Events shall show which users are participating to event.
     * **1.3.2**	Events shall send notifications to participating users, when there is an update to event
   * **1.4   Topics**
     * **1.4.1** Topics shall be any item which are shared by users.
-    * **1.4.2** Topics in a group shall be related to the interest subject.
+    * **1.4.2** Topics in a group shall be related to the interest subject, there will be a report option for this.
   * **1.5   Searching and Tagging**
     * **1.5.1** Searching and tagging system shall provide content as many as possible.
     * **1.5.2** Searching and tagging system shall provide semantic tagging.
