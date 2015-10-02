@@ -27,6 +27,7 @@ We implement an application to help CmpE people know each other's work, interest
   * [Enes Yılmaz](EnesYilmaz)
   * [Osman Nuri Kar](OsmanNuriKar)
   * [Mustafa Doğukan Ocak](MustafaDogukanOcak)
+  * [Berke Can Gürer](Berke)
 
 
 
