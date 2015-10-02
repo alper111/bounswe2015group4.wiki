@@ -12,7 +12,7 @@
   * [Enes Yılmaz](EnesYilmaz)
   * [Osman Nuri Kar](OsmanNuriKar)
   * [Mustafa Doğukan Ocak](MustafaDogukanOcak)
-  * [Berke Can Gürer]
+  * Berke Can Gürer
 
 
 
