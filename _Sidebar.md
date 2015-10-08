@@ -57,6 +57,7 @@
   * [Meeting4-21.03.2015](Meetin4)
   * [Meeting with Customer2-25.03.2015](CustomerMeeting2)
   * [Meeting5-29.03.2015](Meeting5)
+  * [Meeting with Customer3-08.10.2015](Customer Meeting 3)
 
 # Documentation #
 
