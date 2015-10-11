@@ -16,17 +16,14 @@ We implement an application to help CmpE people know each other's work, interest
 
 # Team Members: #
 
-  * [Mert Can Çüçen](MertCan)
-  * [Alper Ahmetoğlu](Alper)
+  * [Mertcan Çüçen](MertCan)
   * [Müge Kurtipek](Muge)
-  * [Leven Özmen](Levent)
   * [Berfu Büyüköz](Berfu)
-  * [Gercek Ilke Gultekin](GercekIlkeGultekin)
+  * [Furkan Caymaz](Furkan)
   * [Oguz Erdogmus](OguzErdogmus)
   * [Erdem Toraman](ErdemToraman) (Communicator)
-  * [Enes Yılmaz](EnesYilmaz)
-  * [Osman Nuri Kar](OsmanNuriKar)
-  * [Mustafa Doğukan Ocak](MustafaDogukanOcak)
+  * [Lau Tsz Yan](Amy)
+  * [Mert Imre](Mert)
   * [Berke Can Gürer](Berke)
 
 
