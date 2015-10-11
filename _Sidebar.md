@@ -2,17 +2,15 @@
 # Team Members: #
 
   * [Mert Can Çüçen](MertCan)
-  * [Alper Ahmetoğlu](Alper)
   * [Müge Kurtipek](Muge)
-  * [Leven Özmen](Levent)
+  * [Furkan Caymaz](Furkan)
   * [Berfu Büyüköz](Berfu)
-  * [Gercek Ilke Gultekin](GercekIlkeGultekin)
+  * [Mert İmre](Mert İmre)
   * [Oguz Erdogmus](OguzErdogmus)
   * [Erdem Toraman](ErdemToraman) (Communicator)
-  * [Enes Yılmaz](EnesYilmaz)
-  * [Osman Nuri Kar](OsmanNuriKar)
-  * [Mustafa Doğukan Ocak](MustafaDogukanOcak)
+  * [Buğrahan Şahin](Buğrahan)
   * [Berke Can Gürer] (Berke)
+  * [Lau Tsz Yan] (Amy)
 
 
 
