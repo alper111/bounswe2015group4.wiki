@@ -14,7 +14,7 @@
   
 ## Actions: ##
 
-  * Setting up development environments (Amazon,Putty and Tomcat). (Erdem)
+  * Setting our deployment server on Amazon Web Services. (Erdem)
   * Revisiting the requirements and updating some of them. (Mertcan, Berfu)
   * Designing the database. (all)
   
