@@ -78,6 +78,7 @@ We implement an application to help CmpE people know each other's work, interest
   * [MeetingUnofficial1-04.10.2015](MeetingUnofficial1)
   * [Meeting11-06.10.2015](Meeting11)
   * [Meeting with Customer3-08.10.2015](Customer Meeting 3)
+  * [Meeting12-13.10.2015](Meeting12)
   
 
   
