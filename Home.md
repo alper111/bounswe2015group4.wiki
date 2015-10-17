@@ -52,7 +52,7 @@ We implement an application to help CmpE people know each other's work, interest
   * [Sequence Diagrams](SeqDiagrams)
   * [Activity Diagrams](Activity-Diagram)
   * [Test Cases](TestCases)
-  * [Project Plan](ProjectPlan)
+  * [Project Plan - NEW](ProjectPlan)
   * [Responsibility Assignment Matrix](RAM)
   * [Doxygen documents for the MathematicalOperations class](https://github.com/bounswe/bounswe2015group4/wiki/DoxygenDocumentationForMathOps.zip)
 
