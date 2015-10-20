@@ -6,7 +6,7 @@
 
 
 Student in computer engineering in Bogazici University.
-Junior level.
+Senior level.
 
 # Contact Info #
 
