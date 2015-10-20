@@ -4,6 +4,9 @@ A team project created by students in Boğaziçi University.
 
 <img src='http://beelives.net/images/2015/08/1440886164_interaction.png' align='center' width='900' height='450' />
 
+http://ec2-52-88-128-202.us-west-2.compute.amazonaws.com:8080/SocialNow/login.html
+
+
 CMPE @ BOUN is a very busy department. It has faculty, students (undergrad & grad), assistants (TA, RA), support staff, and alumni.
 
 There are official and unofficial issues that are maintained on a daily basis. With the load and variety of work this can be difficult to manage. Furthermore, with all the activity going on it is difficult to create and maintain meaningful connection with other people and information.
