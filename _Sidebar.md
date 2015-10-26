@@ -55,7 +55,16 @@
   * [Meeting4-21.03.2015](Meetin4)
   * [Meeting with Customer2-25.03.2015](CustomerMeeting2)
   * [Meeting5-29.03.2015](Meeting5)
+  * [Meeting6-17.04.2015](Meeting6)
+  * [Meeting7-02.05.2015](Meeting7)
+  * [Meeting8-08.05.2015](Meeting8)
+  * [Meeting9-01.10.2015](Meeting9)
+  * [Meeting10-04.10.2015](Meeting10)
+  * [MeetingUnofficial1-04.10.2015](MeetingUnofficial1)
+  * [Meeting11-06.10.2015](Meeting11)
   * [Meeting with Customer3-08.10.2015](Customer Meeting 3)
+  * [Meeting12-11.10.2015](Meeting12)
+  * [Meeting13-13.10.2015](Meeting13)
 
 # Documentation #
 
