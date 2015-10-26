@@ -88,19 +88,24 @@ specified in the system.
        * **1.5.2.2.1** User shall be able to use an already existing tag or can create a new tag.
        * **1.5.2.2.2** User shall be able to add a tag to an existing content if it is permitted, but not anonymously.
     * **1.5.3** Searching and tagging system shall provide semantic search.
-      * **1.5.3.1** Semantic search shall also return content with semantically related tags.
-  * **1.6   Notifications**
-    * **1.6.1**	Notifications shall contain short description about its source.
-    * **1.6.2**	Notifications shall contain an information about, why it has been created.
-  * **1.7 Home Page**
-    * **1.7.1**	Info about user’s own groups and events shall be shown.
-    * **1.7.2**     Info about other users’ activities which are followed by the user is shall be shown.
-    * **1.7.3**     Recommendations about groups and events shall be shown by analyzing the user’s current profile and the ones’ profiles he/she is following.
-    * **1.7.4**    A calendar view option shall be shown.
-      * **1.7.4.1** Calendar shall show the upcoming events.
-  * **1.8  Feedback**
-    * **1.8.1**    End-user feedback shall be concerned by the project team to see needs and fallacies.
-    * **1.8.2** Reports shall be received by the administrator of the system.
+      * **1.5.3.1** For the initial empty system, there shall be used a prepared database which stores many relations between many subjects like MIT's database for this purpose.
+      * **1.5.3.2** As the users provide new tags, this database shall create new relations from these tags and store them.
+      * **1.5.3.3** Semantic search shall also return contents with semantically related tags.
+  * **1.6   Recommendations**
+    * **1.6.1**	There shall be an algorithm running to score groups and events, then to choose best ones to recommend.
+    * **1.6.2**	The system shall recommend new groups and events to the user via analyzing user's current profile and by filtering through an algorithm.
+  * **1.7   Notifications**
+    * **1.7.1**	Notifications shall contain short description about its source.
+    * **1.7.2**	Notifications shall contain an information about, why it has been created.
+  * **1.8 Home Page**
+    * **1.8.1**	Info about user’s own groups and events shall be shown.
+    * **1.8.2**     Info about other users’ activities which are followed by the user shall be shown.
+    * **1.8.3**     Recommendations about groups and events shall be shown
+    * **1.8.4**    A calendar view option shall be shown.
+      * **1.8.4.1** Calendar shall show the upcoming events.
+  * **1.9  Feedback**
+    * **1.9.1**    End-user feedback shall be concerned by the project team to see needs and fallacies.
+    * **1.9.2** Reports shall be received by the administrator of the system.
 
 * **2.  Non- Functional Requirements**
   * **2.1 Availability**
