@@ -4,7 +4,7 @@ A team project created by students in Boğaziçi University.
 
 <img src='http://beelives.net/images/2015/08/1440886164_interaction.png' align='center' width='900' height='450' />
 
-http://ec2-52-11-176-49.us-west-2.compute.amazonaws.com:8080/SocialNow/login.html
+http://ec2-52-11-176-49.us-west-2.compute.amazonaws.com:8080/SocialNowMS1/
 
 
 CMPE @ BOUN is a very busy department. It has faculty, students (undergrad & grad), assistants (TA, RA), support staff, and alumni.
