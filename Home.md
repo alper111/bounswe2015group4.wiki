@@ -83,6 +83,6 @@ We implement an application to help CmpE people know each other's work, interest
   * [Meeting with Customer3-08.10.2015](Customer Meeting 3)
   * [Meeting12-11.10.2015](Meeting12)
   * [Meeting13-13.10.2015](Meeting13)
-  
+  * [Meeting13-19.11.2015](Meeting14)
 
   
