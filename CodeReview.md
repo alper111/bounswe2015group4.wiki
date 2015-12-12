@@ -11,3 +11,5 @@ oguzerdogmus's [commit](https://github.com/bounswe/bounswe2015group4/commit/7a15
 mertcancucen's [commit](https://github.com/bounswe/bounswe2015group4/commit/1c3379246e30d7f5c626752e72a8c7d44810ac99) is reviewed by berfubuyukoz [(show the review)](https://github.com/bounswe/bounswe2015group4/issues/114)
 
 furkancaymaz's [commit](https://github.com/bounswe/bounswe2015group4/commit/f18dba2046cdedb5d695e66fd8943993a822c1eb) is reviewed by mertimre [(show the review)](https://github.com/bounswe/bounswe2015group4/issues/119)
+
+tszyanalau's [commit](https://github.com/bounswe/bounswe2015group4/commit/32f9a8e924af653e767d54970edfa35e3b819003) is reviewed by berfubuyukoz[(show the review)](https://github.com/bounswe/bounswe2015group4/issues/121)
