@@ -1,6 +1,6 @@
 # Code Review Assignment
 
-tszyanalau's [commit](https://github.com/bounswe/bounswe2015group4/commit/32f9a8e924af653e767d54970edfa35e3b819003) is reviewed by berfubuyukoz [(show the review)](https://github.com/bounswe/bounswe2015group4/issues/121)
+mrtcnnccn's [commit](https://github.com/bounswe/bounswe2015group4/commit/a6d2ac21d889ca3605cd7b21a45ff8a2eab4d253) is reviewed by tszyanalau [(show the review)](https://github.com/bounswe/bounswe2015group4/issues/120)
 
 berfubuyukoz's [commit](https://github.com/bounswe/bounswe2015group4/commit/bb8148a72a58bad49c5c1ea5a85774b297886c23) is reviewed by mugekurtipek [(show the review)](https://github.com/bounswe/bounswe2015group4/issues/115)
 
