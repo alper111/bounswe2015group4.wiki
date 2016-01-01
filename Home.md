@@ -2,7 +2,7 @@
 
 A team project created by students in Boğaziçi University.
 
-<img src='http://beelives.net/images/2015/08/1440886164_interaction.png' align='center' width='900' height='450' />
+<img src='http://www.australianbusinessreview.com.au/wp-content/uploads/2014/07/Social-Networking.png' align='center' width='900' height='450' />
 
 http://ec2-52-11-176-49.us-west-2.compute.amazonaws.com:8080/SocialNowMS1/
 
