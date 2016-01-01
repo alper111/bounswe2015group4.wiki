@@ -85,5 +85,6 @@ We implement an application to help CmpE people know each other's work, interest
   * [Meeting12-11.10.2015](Meeting12)
   * [Meeting13-13.10.2015](Meeting13)
   * [Meeting14-19.11.2015](Meeting14)
+  * [Meeting15-01.12.2015](Meeting15)
 
   
