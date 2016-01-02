@@ -28,6 +28,7 @@ We implement an application to help CmpE people know each other's work, interest
   * [Lau Tsz Yan](Amy)
   * [Mert Imre](Mert)
   * [Berke Can Gürer](Berke)
+  * [Buğrahan Şahin](Buğrahan)
 
 
 
